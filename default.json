@@ -130,6 +130,49 @@
       "model": "claude-opus-5-5",
       "effort": "max"
     },
+    "f52uc": {
+      "title": "Claude Fable 5.2 Ultracode",
+      "description": "Fable 5.2 in ultracode mode — xhigh effort + standing dynamic-workflow orchestration",
+      "model": "claude-fable-5-2",
+      "effort": "xhigh",
+      "args": [
+        "--settings",
+        "{\"ultracode\":true}"
+      ],
+      "env": {
+        "CLAUDE_CODE_WORKFLOWS": "1"
+      }
+    },
+    "f52xh": {
+      "title": "Claude Fable 5.2 XHigh",
+      "description": "Claude Fable 5.2 profile with xhigh effort",
+      "model": "claude-fable-5-2",
+      "effort": "xhigh"
+    },
+    "f52h": {
+      "title": "Claude Fable 5.2 High",
+      "description": "Claude Fable 5.2 profile with high effort",
+      "model": "claude-fable-5-2",
+      "effort": "high"
+    },
+    "f52m": {
+      "title": "Claude Fable 5.2 Medium",
+      "description": "Claude Fable 5.2 profile with medium effort",
+      "model": "claude-fable-5-2",
+      "effort": "medium"
+    },
+    "f52l": {
+      "title": "Claude Fable 5.2 Low",
+      "description": "Claude Fable 5.2 profile with low effort",
+      "model": "claude-fable-5-2",
+      "effort": "low"
+    },
+    "f52mx": {
+      "title": "Claude Fable 5.2 Max",
+      "description": "Claude Fable 5.2 profile with max effort",
+      "model": "claude-fable-5-2",
+      "effort": "max"
+    },
     "f51xh": {
       "title": "Claude Fable 5.1 XHigh",
       "description": "Claude Fable 5.1 profile with xhigh effort",
@@ -141,178 +184,6 @@
       "description": "Claude Fable 5.1 profile with high effort",
       "model": "claude-fable-5-1",
       "effort": "high"
-    },
-    "f5uc": {
-      "title": "Claude Fable Ultracode",
-      "description": "Fable 5 in ultracode mode — xhigh effort + standing dynamic-workflow orchestration",
-      "model": "claude-fable-5",
-      "effort": "xhigh",
-      "args": [
-        "--settings",
-        "{\"ultracode\":true}"
-      ],
-      "env": {
-        "CLAUDE_CODE_WORKFLOWS": "1"
-      }
-    },
-    "f5mx": {
-      "title": "Claude Fable Max",
-      "description": "Claude Fable 5 profile with max effort",
-      "model": "claude-fable-5",
-      "effort": "max"
-    },
-    "f5xh": {
-      "title": "Claude Fable XHigh",
-      "description": "Claude Fable 5 profile with xhigh effort",
-      "model": "claude-fable-5",
-      "effort": "xhigh"
-    },
-    "f5h": {
-      "title": "Claude Fable High",
-      "description": "Claude Fable 5 profile with high effort",
-      "model": "claude-fable-5",
-      "effort": "high"
-    },
-    "f5m": {
-      "title": "Claude Fable Medium",
-      "description": "Claude Fable 5 profile with medium effort",
-      "model": "claude-fable-5",
-      "effort": "medium"
-    },
-    "f5l": {
-      "title": "Claude Fable Low",
-      "description": "Claude Fable 5 profile with low effort",
-      "model": "claude-fable-5",
-      "effort": "low"
-    },
-    "o5uc": {
-      "title": "Claude Opus Ultracode",
-      "description": "Opus 5 in ultracode mode — xhigh effort + standing dynamic-workflow orchestration",
-      "model": "claude-opus-5",
-      "effort": "xhigh",
-      "args": [
-        "--settings",
-        "{\"ultracode\":true}"
-      ],
-      "env": {
-        "CLAUDE_CODE_WORKFLOWS": "1"
-      }
-    },
-    "o5mx": {
-      "title": "Claude Opus Max",
-      "description": "Claude Opus 5 profile with max effort",
-      "model": "claude-opus-5",
-      "effort": "max"
-    },
-    "o5xh": {
-      "title": "Claude Opus XHigh",
-      "description": "Claude Opus 5 profile with xhigh effort",
-      "model": "claude-opus-5",
-      "effort": "xhigh"
-    },
-    "o5h": {
-      "title": "Claude Opus High",
-      "description": "Claude Opus 5 profile with high effort",
-      "model": "claude-opus-5",
-      "effort": "high"
-    },
-    "o5m": {
-      "title": "Claude Opus Medium",
-      "description": "Claude Opus 5 profile with medium effort",
-      "model": "claude-opus-5",
-      "effort": "medium"
-    },
-    "o5l": {
-      "title": "Claude Opus Low",
-      "description": "Claude Opus 5 profile with low effort",
-      "model": "claude-opus-5",
-      "effort": "low"
-    },
-    "o48uc": {
-      "title": "Claude Opus 4.8 Ultracode",
-      "description": "Opus 4.8 in ultracode mode — xhigh effort + standing dynamic-workflow orchestration",
-      "model": "claude-opus-4-8",
-      "effort": "xhigh",
-      "args": [
-        "--settings",
-        "{\"ultracode\":true}"
-      ],
-      "env": {
-        "CLAUDE_CODE_WORKFLOWS": "1"
-      }
-    },
-    "o48mx": {
-      "title": "Claude Opus 4.8 Max",
-      "description": "Claude Opus 4.8 profile with max effort",
-      "model": "claude-opus-4-8",
-      "effort": "max"
-    },
-    "o48xh": {
-      "title": "Claude Opus 4.8 XHigh",
-      "description": "Claude Opus 4.8 profile with xhigh effort",
-      "model": "claude-opus-4-8",
-      "effort": "xhigh"
-    },
-    "o48h": {
-      "title": "Claude Opus 4.8 High",
-      "description": "Claude Opus 4.8 profile with high effort",
-      "model": "claude-opus-4-8",
-      "effort": "high"
-    },
-    "o48m": {
-      "title": "Claude Opus 4.8 Medium",
-      "description": "Claude Opus 4.8 profile with medium effort",
-      "model": "claude-opus-4-8",
-      "effort": "medium"
-    },
-    "o48l": {
-      "title": "Claude Opus 4.8 Low",
-      "description": "Claude Opus 4.8 profile with low effort",
-      "model": "claude-opus-4-8",
-      "effort": "low"
-    },
-    "s5uc": {
-      "title": "Claude Sonnet Ultracode",
-      "description": "Sonnet 5 in ultracode mode — xhigh effort + standing dynamic-workflow orchestration",
-      "model": "claude-sonnet-5",
-      "effort": "xhigh",
-      "args": [
-        "--settings",
-        "{\"ultracode\":true}"
-      ],
-      "env": {
-        "CLAUDE_CODE_WORKFLOWS": "1"
-      }
-    },
-    "s5mx": {
-      "title": "Claude Sonnet Max",
-      "description": "Claude Sonnet 5 profile with max effort",
-      "model": "claude-sonnet-5",
-      "effort": "max"
-    },
-    "s5xh": {
-      "title": "Claude Sonnet XHigh",
-      "description": "Claude Sonnet 5 profile with xhigh effort",
-      "model": "claude-sonnet-5",
-      "effort": "xhigh"
-    },
-    "s5h": {
-      "title": "Claude Sonnet High",
-      "description": "Claude Sonnet 5 profile with high effort",
-      "model": "claude-sonnet-5",
-      "effort": "high"
-    },
-    "s5m": {
-      "title": "Claude Sonnet Medium",
-      "description": "Claude Sonnet 5 profile with medium effort",
-      "model": "claude-sonnet-5",
-      "effort": "medium"
-    },
-    "s5l": {
-      "title": "Claude Sonnet Low",
-      "description": "Claude Sonnet 5 profile with low effort",
-      "model": "claude-sonnet-5",
-      "effort": "low"
     }
   },
   "codex": {
@@ -376,106 +247,70 @@
       "model": "gpt-6.1-sol",
       "reasoningEffort": "low"
     },
-    "solu": {
-      "title": "GPT-5.6 Sol Ultra",
-      "description": "GPT-5.6 Sol (flagship) with ultra reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61u": {
+      "title": "GPT-6.1 Terra Ultra",
+      "description": "GPT-6.1 Terra (balanced) with ultra reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "ultra"
     },
-    "solmx": {
-      "title": "GPT-5.6 Sol Max",
-      "description": "GPT-5.6 Sol (flagship) with max reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61mx": {
+      "title": "GPT-6.1 Terra Max",
+      "description": "GPT-6.1 Terra (balanced) with max reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "max"
     },
-    "solxh": {
-      "title": "GPT-5.6 Sol XHigh",
-      "description": "GPT-5.6 Sol (flagship) with xhigh reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61xh": {
+      "title": "GPT-6.1 Terra XHigh",
+      "description": "GPT-6.1 Terra (balanced) with xhigh reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "xhigh"
     },
-    "solh": {
-      "title": "GPT-5.6 Sol High",
-      "description": "GPT-5.6 Sol (flagship) with high reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61h": {
+      "title": "GPT-6.1 Terra High",
+      "description": "GPT-6.1 Terra (balanced) with high reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "high"
     },
-    "solm": {
-      "title": "GPT-5.6 Sol Medium",
-      "description": "GPT-5.6 Sol (flagship) with medium reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61m": {
+      "title": "GPT-6.1 Terra Medium",
+      "description": "GPT-6.1 Terra (balanced) with medium reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "medium"
     },
-    "soll": {
-      "title": "GPT-5.6 Sol Low",
-      "description": "GPT-5.6 Sol (flagship) with low reasoning effort",
-      "model": "gpt-5.6-sol",
+    "t61l": {
+      "title": "GPT-6.1 Terra Low",
+      "description": "GPT-6.1 Terra (balanced) with low reasoning effort",
+      "model": "gpt-6.1-terra",
       "reasoningEffort": "low"
     },
-    "teru": {
-      "title": "GPT-5.6 Terra Ultra",
-      "description": "GPT-5.6 Terra (balanced) with ultra reasoning effort",
-      "model": "gpt-5.6-terra",
-      "reasoningEffort": "ultra"
-    },
-    "termx": {
-      "title": "GPT-5.6 Terra Max",
-      "description": "GPT-5.6 Terra (balanced) with max reasoning effort",
-      "model": "gpt-5.6-terra",
+    "l6mx": {
+      "title": "GPT-6 Luna Max",
+      "description": "GPT-6 Luna (fast/affordable) with max reasoning effort",
+      "model": "gpt-6-luna",
       "reasoningEffort": "max"
     },
-    "terxh": {
-      "title": "GPT-5.6 Terra XHigh",
-      "description": "GPT-5.6 Terra (balanced) with xhigh reasoning effort",
-      "model": "gpt-5.6-terra",
+    "l6xh": {
+      "title": "GPT-6 Luna XHigh",
+      "description": "GPT-6 Luna (fast/affordable) with xhigh reasoning effort",
+      "model": "gpt-6-luna",
       "reasoningEffort": "xhigh"
     },
-    "terh": {
-      "title": "GPT-5.6 Terra High",
-      "description": "GPT-5.6 Terra (balanced) with high reasoning effort",
-      "model": "gpt-5.6-terra",
+    "l6h": {
+      "title": "GPT-6 Luna High",
+      "description": "GPT-6 Luna (fast/affordable) with high reasoning effort",
+      "model": "gpt-6-luna",
       "reasoningEffort": "high"
     },
-    "term": {
-      "title": "GPT-5.6 Terra Medium",
-      "description": "GPT-5.6 Terra (balanced) with medium reasoning effort",
-      "model": "gpt-5.6-terra",
+    "l6m": {
+      "title": "GPT-6 Luna Medium",
+      "description": "GPT-6 Luna (fast/affordable) with medium reasoning effort",
+      "model": "gpt-6-luna",
       "reasoningEffort": "medium"
     },
-    "terl": {
-      "title": "GPT-5.6 Terra Low",
-      "description": "GPT-5.6 Terra (balanced) with low reasoning effort",
-      "model": "gpt-5.6-terra",
-      "reasoningEffort": "low"
-    },
-    "lunmx": {
-      "title": "GPT-5.6 Luna Max",
-      "description": "GPT-5.6 Luna (fast/affordable) with max reasoning effort",
-      "model": "gpt-5.6-luna",
-      "reasoningEffort": "max"
-    },
-    "lunxh": {
-      "title": "GPT-5.6 Luna XHigh",
-      "description": "GPT-5.6 Luna (fast/affordable) with xhigh reasoning effort",
-      "model": "gpt-5.6-luna",
-      "reasoningEffort": "xhigh"
-    },
-    "lunh": {
-      "title": "GPT-5.6 Luna High",
-      "description": "GPT-5.6 Luna (fast/affordable) with high reasoning effort",
-      "model": "gpt-5.6-luna",
-      "reasoningEffort": "high"
-    },
-    "lunm": {
-      "title": "GPT-5.6 Luna Medium",
-      "description": "GPT-5.6 Luna (fast/affordable) with medium reasoning effort",
-      "model": "gpt-5.6-luna",
-      "reasoningEffort": "medium"
-    },
-    "lunl": {
-      "title": "GPT-5.6 Luna Low",
-      "description": "GPT-5.6 Luna (fast/affordable) with low reasoning effort",
-      "model": "gpt-5.6-luna",
+    "l6l": {
+      "title": "GPT-6 Luna Low",
+      "description": "GPT-6 Luna (fast/affordable) with low reasoning effort",
+      "model": "gpt-6-luna",
       "reasoningEffort": "low"
     }
   },
