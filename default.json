@@ -387,6 +387,12 @@
     }
   },
   "opencode": {
+    "dsfmx": {
+      "title": "DeepSeek V4.1 Flash Max (OpenCode)",
+      "description": "DeepSeek V4.1 Flash via the OpenCode Go provider with max reasoning variant",
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "variant": "max"
+    },
     "fireworks-kimi": {
       "title": "Fireworks Kimi",
       "description": "Kimi K2.5 Turbo routed through Fireworks",
