@@ -187,6 +187,48 @@
     }
   },
   "codex": {
+    "a63p": {
+      "title": "GPT-6.3 Astra Persistent",
+      "description": "GPT-6.3 Astra (most capable) with persistent reasoning effort: keeps working on long-running tasks with a 24-hour turn budget",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "persistent"
+    },
+    "a63u": {
+      "title": "GPT-6.3 Astra Ultra",
+      "description": "GPT-6.3 Astra (most capable) with ultra reasoning effort: maximum reasoning with automatic task delegation",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "ultra"
+    },
+    "a63mx": {
+      "title": "GPT-6.3 Astra Max",
+      "description": "GPT-6.3 Astra (most capable) with max reasoning effort",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "max"
+    },
+    "a63xh": {
+      "title": "GPT-6.3 Astra XHigh",
+      "description": "GPT-6.3 Astra (most capable) with xhigh reasoning effort",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "xhigh"
+    },
+    "a63h": {
+      "title": "GPT-6.3 Astra High",
+      "description": "GPT-6.3 Astra (most capable) with high reasoning effort",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high"
+    },
+    "a63m": {
+      "title": "GPT-6.3 Astra Medium",
+      "description": "GPT-6.3 Astra (most capable) with medium reasoning effort",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "medium"
+    },
+    "a63l": {
+      "title": "GPT-6.3 Astra Low",
+      "description": "GPT-6.3 Astra (most capable) with low reasoning effort",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "low"
+    },
     "a62mx": {
       "title": "GPT-6.2 Astra Max",
       "description": "GPT-6.2 Astra (most capable) with max reasoning effort",
