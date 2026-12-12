@@ -229,6 +229,55 @@
       "model": "gpt-6.3-astra",
       "reasoningEffort": "low"
     },
+    "a63pf": {
+      "title": "GPT-6.3 Astra Persistent Fast",
+      "description": "GPT-6.3 Astra with persistent reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "persistent",
+      "serviceTier": "fast"
+    },
+    "a63uf": {
+      "title": "GPT-6.3 Astra Ultra Fast",
+      "description": "GPT-6.3 Astra with ultra reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "ultra",
+      "serviceTier": "fast"
+    },
+    "a63mxf": {
+      "title": "GPT-6.3 Astra Max Fast",
+      "description": "GPT-6.3 Astra with max reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "max",
+      "serviceTier": "fast"
+    },
+    "a63xhf": {
+      "title": "GPT-6.3 Astra XHigh Fast",
+      "description": "GPT-6.3 Astra with xhigh reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "xhigh",
+      "serviceTier": "fast"
+    },
+    "a63hf": {
+      "title": "GPT-6.3 Astra High Fast",
+      "description": "GPT-6.3 Astra with high reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "serviceTier": "fast"
+    },
+    "a63mf": {
+      "title": "GPT-6.3 Astra Medium Fast",
+      "description": "GPT-6.3 Astra with medium reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "medium",
+      "serviceTier": "fast"
+    },
+    "a63lf": {
+      "title": "GPT-6.3 Astra Low Fast",
+      "description": "GPT-6.3 Astra with low reasoning effort and Fast mode (can use more credits)",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "serviceTier": "fast"
+    },
     "a62mx": {
       "title": "GPT-6.2 Astra Max",
       "description": "GPT-6.2 Astra (most capable) with max reasoning effort",
