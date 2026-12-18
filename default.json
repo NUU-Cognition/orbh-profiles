@@ -588,6 +588,26 @@
       "title": "Gemini 4 Neon Low",
       "description": "Gemini 4 Neon with low reasoning via Antigravity CLI",
       "model": "gemini-4-neon-low"
+    },
+    "hexh": {
+      "title": "Gemini Helium XHigh",
+      "description": "Gemini Helium with xhigh reasoning via Antigravity CLI",
+      "model": "gemini-helium-xhigh"
+    },
+    "heh": {
+      "title": "Gemini Helium High",
+      "description": "Gemini Helium with high reasoning via Antigravity CLI",
+      "model": "gemini-helium-high"
+    },
+    "hem": {
+      "title": "Gemini Helium Medium",
+      "description": "Gemini Helium with medium reasoning via Antigravity CLI",
+      "model": "gemini-helium-medium"
+    },
+    "hel": {
+      "title": "Gemini Helium Low",
+      "description": "Gemini Helium with low reasoning via Antigravity CLI",
+      "model": "gemini-helium-low"
     }
   }
 }
