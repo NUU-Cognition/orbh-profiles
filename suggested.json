@@ -1,7 +1,8 @@
 {
   "//": "Shared suggested Orbh launcher profiles synced from NUU-Cognition/orbh-profiles. Launchers show these targets in order when a computer has no custom sessionProfiles allow-list. Run `flint orbh profiles update` to pull the latest list.",
   "suggestedProfiles": [
-    "claude/o55xh",
+    "claude/o56xh",
+    "claude/s56xh",
     "claude/f52xh",
     "claude/f52h",
     "agy/n4xh",
